@@ -1,10 +1,10 @@
-# MJ Notch Companion v9.0 (Open Edition)
+# MJ Notch Companion v9.8.5 (Open Edition)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Português (Brasil)](README.pt-BR.md) · [Site Showcase Interativo](docs/index.html)
 
-Ilha Dinâmica nativa para Windows 10/11 (`Floating Pill` + `AppBar Acoplada`) com mascote animada em 60fps (**Foquinha**), telemetria de CPU/GPU e cota de IA, voo entre múltiplos monitores, controles de mídia WinRT SMTC, Pomodoro e hábitos configuráveis (`ExpandPillTimers`), Inspetor de 16 Subagentes, ponte de voz offline PT-BR e integração modular com o **Mercury Agent** (`127.0.0.1:6174`).
+Ilha Dinâmica nativa para Windows 10/11 (`Floating Pill` + `AppBar Acoplada` + **`✦ TOUCH` Touch Bar**) com mascote animada em 60fps (**Foquinha** + 4 pets de ombro com escala livre `50%–600%` sem cortes), telemetria real em janela móvel (`5h`/`7d`), lançador de `/Comandos` e Agent Skills com tooltips, AirPods nativo via BLE + AAP (zero bridge externa), motor adaptativo `480x360` ↔ `4K`, controles WinRT SMTC + Focus Radio embutida, Pomodoro/hábitos (`ExpandPillTimers`) e Inspetor de 16 Subagentes.
 
-> Repositório focado em distribuição compilada pronta para uso: **Instalador Nativo C++ Win32 (`MJNotchSetup.exe`)**, Skills portáteis para agentes, documentação trilíngue, site interativo e dois vídeos de 30 segundos. Todos os bancos de domínio privados e personas pessoais foram removidos desta edição aberta.
+> Repositório focado em distribuição compilada pronta para uso: **Instalador Nativo C++ Win32 (`MJNotchSetup.exe`)**, Skills portáteis para agentes, documentação trilíngue, site interativo e dois vídeos de 30 segundos. Fluxos pessoais e bancos de domínio privados foram completamente removidos desta edição aberta.
 
 ---
 
@@ -29,6 +29,15 @@ Os painéis de **Timers/Hábitos (`ExpandPillTimers`)** e **Subagentes** alterna
 | **Modo AppBar (Acoplada)** | Hardware Grafite Apple (Escuro/Claro) | `#111113` Dark / `#FFFFFF` Light, hairline `1px #27272A` | `Ctrl+Alt+A` |
 
 ---
+
+## Novidades da v9.8.5
+
+- **Modo Touch Bar (`✦ TOUCH`):** Alterna entre a barra clássica e a Touch Bar ao vivo com atividade de código, busca/filtros de `/Comandos` e skills (`Todos`, `Built`, `Proj`, `Skills`, `Plug`, `Notch`), tooltips ricos ao passar o mouse, cota/tokens reais em janela móvel **5h / 7d** e botão `↻ SYNC`.
+- **Catálogo de 71 Animações + 4 Pets Coreografados:** 15 cenas de programação (`code_read`, `code_write`, `code_search`, `code_command`, `code_done_tests`, `code_done_commit`, etc.) + 3 overlays com coreografia integrada dos 4 pets (**Doris**, **Pikachu**, **Pascal**, **Parrot**).
+- **Escala Arbitrária sem Cortes (`50%`–`600%`):** Redimensione a mascote livremente por slider, `Ctrl+Scroll` ou `POST /mascot_scale` sem cortar as bordas da barra.
+- **Matriz Multi-Monitor & Resolução (`480x360` ↔ `4K`):** Adaptação automática de DPI/largura em trocas de tela sem cache obsoleto nem cortes de subtítulo.
+- **AirPods Nativo BLE + AAP (Sem Apps Externos):** Leitura direta de bateria L/R/Case, modo ANC/Transparência/Adaptativo e detecção intra-auricular no Windows.
+- **Focus Radio Embutida & Skin Studio Limpo:** 4 estações offline embutidas no binário e seletor unificado sem poluição visual.
 
 ## Funcionalidades Principais
 

@@ -1,15 +1,27 @@
-# MJ Notch Companion v9.0 (Open Edition)
+# MJ Notch Companion v9.8.5 (Open Edition)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Português (Brasil)](README.pt-BR.md) · [Interactive Showcase Site](docs/index.html)
 
-[![Platform](https://img.shields.io/badge/Windows-10%2F11_x64-111113?style=flat-square)](installer/MJNotchSetup.exe)
+[![Platform](https://img.shields.io/badge/Windows-10%2F11_x64-111113?style=flat-square)](https://github.com/santanaluiz181-cell/mj-notch-companion/releases/tag/v9.8.5)
 [![Installer](https://img.shields.io/badge/Setup-C%2B%2B_Win32_Native-FFC000?style=flat-square&labelColor=111113)](installer/MJNotchSetup.exe)
 [![IPC](https://img.shields.io/badge/Local_IPC-%3A49211%20%2F%20%3A49212-16A34A?style=flat-square&labelColor=111113)](#architecture)
-[![Skins](https://img.shields.io/badge/Foquinha_Skins-48_Collectibles-D97706?style=flat-square&labelColor=111113)](media/all_skins_transitions_proof.png)
+[![Touch Bar](https://img.shields.io/badge/Touch_Bar-71_Animations-3B82F6?style=flat-square&labelColor=111113)](#whats-new-in-v985)
+[![Skins](https://img.shields.io/badge/Mascot_Scale-50%25--600%25_Unclipped-D97706?style=flat-square&labelColor=111113)](media/all_skins_transitions_proof.png)
 
-A native Windows 10/11 desktop Dynamic Island (`Floating Pill` + `Docked AppBar`) with a reactive 60fps companion mascot (**Foquinha**), hardware/AI telemetry, multi-monitor flight, WinRT media control, Pomodoro + habits (`ExpandPillTimers`), 16-specialist Swarm Inspector, offline PT-BR voice routing, and optional Mercury Agent (`127.0.0.1:6174`) integration.
+A native Windows 10/11 desktop Dynamic Island (`Floating Pill` + `Docked AppBar` + **`✦ TOUCH` Touch Bar**) with a reactive 60fps companion mascot (**Foquinha** & 4 animated shoulder pets), real rolling `5h`/`7d` Antigravity telemetry, one-tap `/Commands` & Agent Skills launcher, native AirPods BLE + AAP telemetry, multi-monitor flight (`480x360` ↔ `4K` DPI-adaptive), WinRT + Focus Radio media control, Pomodoro + habits (`ExpandPillTimers`), and 16-specialist Swarm Inspector.
 
-> Distributed as compiled Windows binaries + native C++ Win32 Setup Installer (`MJNotchSetup.exe`) + portable AI Agent Skills + Showcase Website + 30s Showreels. Personal journalism/domain corpora are stripped out of this public build.
+> Distributed as compiled Windows binaries + native C++ Win32 Setup Installer (`MJNotchSetup.exe`) + portable AI Agent Skills + Showcase Website + 30s Showreels. Personal workflows and domain-specific corpora are stripped out of this public Open Edition.
+
+---
+
+## What's New in v9.8.5
+
+- **Touch Bar Mode (`✦ TOUCH` AppBar Variant):** Switch your top/bottom bar between **Classic Docked Bar** and live **Touch Bar** with real-time coding activity, searchable `/Commands` & Agent Skills launcher (`All`, `Built-in`, `Project`, `Skills`, `Plugins`, `Notch`), rich hover tooltips, real rolling `5h` / `7d` local transcript token telemetry, and a `↻ SYNC` button to clear stale overrides on demand.
+- **71-Animation Catalog & 4 Companion Pets:** 15 dedicated coding animation scenes (`code_read`, `code_write`, `code_search`, `code_command`, `code_web`, `code_agent`, `code_done_tests`, `code_done_commit`, `code_done_push`, `code_waiting`, `code_error`, `code_sleep`, etc.) plus 50+ mascot reactions & 3 overlays (`GET /animations_catalog`, `POST /coding_anim`), all choreographed with the 4 vector pets (**Doris**, **Pikachu**, **Pascal**, **Parrot**).
+- **Unclipped Arbitrary Mascot Scaling (`50%`–`600%`):** Scale the companion up to `6.0x` via Skin Studio slider, `Ctrl+Scroll`, or `POST /mascot_scale` inside an expanded transparent overhang layer with zero clipping.
+- **Adaptive Display Engine (`480x360` ↔ `4K`):** Validated across `721` resolution/DPI geometry transitions (including ultra-wide and custom small monitors) so the bar never keeps stale bounds or clips subtitles.
+- **Native AirPods BLE + AAP Telemetry (Zero Third-Party Bridge):** Direct Windows BLE Continuity beacons + RFCOMM Apple Accessory Protocol for Left/Right/Case battery %, ANC/Transparency/Adaptive noise control, ear detection auto-pause/resume, and concentric Apple-HIG nearby cards.
+- **Embedded 4-Station Focus Radio & Clean Skin Studio:** Built-in offline Focus Radio tracks + streamlined Skin/Persona Studio (`Ctrl+Alt+G`).
 
 ---
 
@@ -56,16 +68,18 @@ Verification triggers directly from:
 
 ### 4. Kobi-Style Desktop Ergonomics & Media Control
 - **Fullscreen Auto-Hide:** `SHQueryUserNotificationState` + foreground bounds detection hides overlays cleanly during fullscreen video/games without stealing focus.
-- **Multi-Monitor Drag & Snap:** Drag Floating Pill across monitors and persist per-display dock anchors.
-- **WinRT SMTC Media Playback:** Event-driven (`MediaPropertiesChanged` / `PlaybackInfoChanged`) Spotify, browser, and local player title + Play/Pause/Prev/Next inside Notch and AppBar.
+- **Multi-Monitor Drag & Snap (`480x360` ↔ `4K`):** Drag Floating Pill or dock AppBar across monitors (`100%–200%` DPI) with automatic work-area cache invalidation so screen changes never clip or shrink subtitles.
+- **Embedded Focus Radio & WinRT SMTC Playback:** 4 built-in offline Focus Radio stations plus event-driven (`MediaPropertiesChanged` / `PlaybackInfoChanged`) Spotify, browser, and local player controls inside Pill, Touch Bar, and AppBar.
 - **Offline Voice Bridge:** Optional modular Vosk STT + Piper TTS wake-word (`Oi Foquinha, ...`) router targeting local agents without cloud API burn.
 
-### 5. Mercury Agent Integration (`127.0.0.1:6174`) & PC App Automation
-Can an AI assistant connected to MJ Notch control local desktop apps such as opening Spotify and starting a playlist?
-Yes: when paired with a local automation runtime like **Mercury Agent** (`cosmicstack-labs/mercury-agent`, MIT license) running on `127.0.0.1:6174`:
-1. MJ Notch connects to Mercury's local HTTP/WebSocket status endpoint (`127.0.0.1:6174`) without duplicating daemon processes.
-2. You can instruct the local agent (via voice or prompt) to launch desktop applications (`spotify.exe`), play music, run builds, or automate system workflows while reporting live task status, daily token `/budget` percentage, and Telegram/Discord/Slack/Signal notifications directly onto the Notch strip.
-3. Once Spotify or a browser begins playing, MJ Notch's built-in WinRT SMTC monitor picks up track metadata automatically so Play/Pause/Skip stay one click away.
+### 5. Local HTTP IPC API (`127.0.0.1:49211`) & Mercury Agent (`127.0.0.1:6174`)
+Drive **MJ Notch Companion** programmatically from any coding agent, CLI workflow, or **Mercury Agent** (`cosmicstack-labs/mercury-agent`, MIT):
+- `GET /antigravity_status` — Live CPU/GPU, rolling `5h`/`7d` quota/tokens, active subagents, and timer/habit state
+- `GET /touchbar_status` & `POST /touchbar_sync` — Touch Bar scene, discovered `/commands`, and manual override cleanup/refresh
+- `GET /animations_catalog` & `POST /coding_anim` — All 71 registered animations & live tool-scene choreography
+- `POST /mascot_scale` — Set unclipped mascot scale from `0.5` (`50%`) to `6.0` (`600%`)
+- `GET /airpods_status` — Native BLE + AAP battery and noise-control telemetry
+- `POST /mascot_greeting` / `POST /mascot_state` — Speech bubble notifications & 60fps pet/mascot reactions
 
 ---
 
@@ -73,12 +87,12 @@ Yes: when paired with a local automation runtime like **Mercury Agent** (`cosmic
 
 ```mermaid
 flowchart LR
-  User["Desktop User · Keyboard / Mouse / Voice"] --> UI["MJNotch.exe (WPF Pill + AppBar + 48 Skins)"]
-  UI --> Win32["Win32 Native: Hotkeys · SMTC · SHAppBarMessage · Fullscreen"]
-  UI --> Timers["PillTimerHabitEngine + FactChecker"]
+  User["Desktop User · Keyboard / Mouse / Touch Bar"] --> UI["MJNotch.exe (Pill + AppBar + Touch Bar)"]
+  UI --> Win32["Win32 Native: Hotkeys · SMTC · SHAppBarMessage · BLE/AAP"]
+  UI --> Timers["PillTimerHabitEngine + 71 Animations + Focus Radio"]
   UI --> IPC["Local IPC :49211 + LAN PWA :49212"]
-  IPC --> Agents["Antigravity / Tactical Swarm (16 Roles)"]
-  IPC --> Mercury["Optional Mercury Agent (:6174 · Telegram/Discord/OS Actions)"]
+  IPC --> Agents["Antigravity / Tactical Swarm (16 Roles · 5h/7d Telemetry)"]
+  IPC --> Mercury["Optional Mercury Agent (:6174 · OS Actions & Budgets)"]
 ```
 
 ---

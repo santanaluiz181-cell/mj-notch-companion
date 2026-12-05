@@ -1,10 +1,10 @@
-# MJ Notch Companion v9.0 (开源版 / Open Edition)
+# MJ Notch Companion v9.8.5 (开源版 / Open Edition)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Português (Brasil)](README.pt-BR.md) · [交互式展示站点](docs/index.html)
 
-Windows 10/11 原生桌面动态灵动岛 (`悬浮胶囊 Pill` + `顶部停靠栏 AppBar`)，内置 60fps 响应式海豹吉祥物 (**Foquinha**)、系统与 AI 遥测、跨显示器飞行、WinRT 媒体控制、可配置番茄钟与习惯清单 (`ExpandPillTimers`)、16 角色智能体军团检查器、离线语音桥接以及可选的 **Mercury Agent** (`127.0.0.1:6174`) 集成。
+Windows 10/11 原生桌面动态灵动岛 (`悬浮胶囊 Pill` + `顶部停靠栏 AppBar` + **`✦ TOUCH` 实时 Touch Bar**)，内置 60fps 响应式海豹吉祥物 (**Foquinha** 与 4 只联动肩宠，支持 `50%–600%` 无裁剪自由缩放)、真实 `5h`/`7d` 会话用量统计、一键 `/命令` 与技能启动器、原生 AirPods BLE+AAP 遥测（零第三方桥接）、`480x360` ↔ `4K` 多屏自适应引擎、WinRT 与内置 4 电台 Focus Radio、可配置番茄钟 (`ExpandPillTimers`) 及 16 角色智能体检查器。
 
-> 本仓库提供完整编译发布的 Windows 原生程序与 **C++ Win32 原生安装程序 (`MJNotchSetup.exe`)**、可移植 AI Agent Skills、多语言视觉文档以及两条 30 秒 1080p 动态演示视频（已移除个人语料库与私有业务配置）。
+> 本仓库提供完整编译发布的 Windows 原生程序与 **C++ Win32 原生安装程序 (`MJNotchSetup.exe`)**、可移植 AI Agent Skills、多语言视觉文档以及两条 30 秒 1080p 动态演示视频（已彻底移除个人语料库与私有业务配置）。
 
 ---
 
@@ -29,6 +29,14 @@ Windows 10/11 原生桌面动态灵动岛 (`悬浮胶囊 Pill` + `顶部停靠�
 | **Docked AppBar 停靠栏** | 苹果石墨硬件风 (Apple Graphite) | `#111113` 深色 / `#FFFFFF` 浅色、`1px` 细线边框 | `Ctrl+Alt+A` |
 
 ---
+
+## v9.8.5 新特性
+
+- **Touch Bar 编程模式 (`✦ TOUCH`)：** 一键切换实时 Touch Bar，聚合活跃工具场景、可搜索 `/命令` 与技能分类 (`All`、`Built`、`Proj`、`Skills`、`Plug`、`Notch`)、悬停提示、`5h`/`7d` 真实 Token 统计与 `↻ SYNC` 手动同步。
+- **71 项动作目录与 4 只联动肩宠：** 包含 15 个编程场景 (`code_read`、`code_write`、`code_search`、`code_command`、`code_done_tests`、`code_done_commit` 等) 与 3 个覆盖层，4 只宠物与海豹同步编舞。
+- **50%–600% 无裁剪缩放：** 通过滑块、`Ctrl+滚轮` 或 `POST /mascot_scale` 自由突破栏高缩放，独立悬垂渲染层不裁切边缘。
+- **480x360 ↔ 4K 自适应布局：** 在高/低分辨率与多 DPI 切换下自动失效旧缓存，保证文字不截断、控件不重叠。
+- **原生 AirPods BLE + AAP：** 直接解析 Continuity BLE 广播与 RFCOMM AAP 电量、降噪模式及入耳检测。
 
 ## 核心功能亮点
 
